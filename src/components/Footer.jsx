@@ -1,4 +1,4 @@
-const Footer = () => {
+export const Footer = () => {
   return (
     <footer>
       <h2 className="text-4xl font-bold text-gray-700">
@@ -7,5 +7,3 @@ const Footer = () => {
     </footer>
   );
 };
-
-export default Footer;

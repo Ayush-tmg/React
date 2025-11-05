@@ -1,6 +1,6 @@
 import react from "../assets/react.svg";
 
-export default function Navbar() {
+export function Navbar() {
   return (
     <nav className="text-white">
       <img src={react} alt="" srcset="" />
